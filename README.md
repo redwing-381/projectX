@@ -6,9 +6,11 @@
 
 **AI-powered notification bridge that forwards urgent messages to your keypad phone via SMS.**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://projectx-solai.up.railway.app)
+[![Watch the 30-second demo](https://img.shields.io/badge/Watch-30s%20Demo-brightgreen?style=for-the-badge)](https://cdn.jsdelivr.net/gh/redwing-381/projectX@main/docs/launch.mp4)
 [![PyPI](https://img.shields.io/pypi/v/projectx-cli?style=for-the-badge&label=CLI)](https://pypi.org/project/projectx-cli/)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+
+<a href="https://cdn.jsdelivr.net/gh/redwing-381/projectX@main/docs/launch.mp4"><img src="docs/images/launch-poster.jpg" alt="ProjectX in 30 seconds: click to play the demo video" width="720"></a>
 
 </div>
 
@@ -181,7 +183,7 @@ This project was built using Kiro's spec-driven development:
 
 | Resource | URL |
 |:--------:|:----|
-| 🌐 Live Demo | https://projectx-solai.up.railway.app |
+| ▶️ 30-second demo | [docs/launch.mp4](https://cdn.jsdelivr.net/gh/redwing-381/projectX@main/docs/launch.mp4) |
 | 📦 CLI Package | https://pypi.org/project/projectx-cli/ |
 | 📝 Dev Log | [DEVLOG.md](DEVLOG.md) |
 
